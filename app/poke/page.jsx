@@ -1,3 +1,4 @@
+import ErrorDisplay from "@/components/error-display";
 import LoadingSpinner from "@/components/loading-spinner";
 import PokemonTypeInfo from "@/components/pokemin-info";
 import PokemonTable from "@/components/pokemon-table";
